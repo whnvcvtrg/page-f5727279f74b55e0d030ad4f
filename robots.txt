@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zh.ipuswrg.cn/sitemap.xml

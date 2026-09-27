@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "38bf911b2980f96e4cee5fa9",
+  "owner": "whnvcvtrg",
+  "repo": "page-f5727279f74b55e0d030ad4f",
+  "title": "青云梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f5727279f74b55e0d030ad4f",
+      "a": "青云梯",
+      "b": "",
+      "entity": "青云梯",
+      "brand": "青云梯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "a0ae62abbda247e02975ba4ebe48a11d28db90f37256b0cce8bc576a0bdecf15",
+      "content": {
+        "keyword1": "青云梯",
+        "keyword2": "",
+        "primary_entity": "青云梯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "青云梯官网介绍机场订阅、VPN 梯子与网络加速的配置流程，说明使用场景、操作步骤与客户端下载入口，帮助你按步骤完成导入并开始连接。",
+          "AI_DESCRIPTION": "青云梯官网介绍机场订阅、VPN 梯子与网络加速的配置流程，说明使用场景、操作步骤与客户端下载入口，帮助你按步骤完成导入并开始连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>.page{font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;background:#eceaf1;color:#241c30;line-height:1.75;font-size:16px}.page *{box-sizing:border-box} .page a{color:#5b3d8c} .top{padding:14px 20px;background:#e4e0ec;border-bottom:1px solid #d4cde0} .top nav{display:flex;flex-wrap:wrap;gap:10px 18px;max-width:840px;margin:0 auto} .top nav a{color:#4a3274;text-decoration:none;font-size:14px;font-weight:600} .hero{max-width:840px;margin:0 auto;padding:76px 20px 64px} .hero h1{font-size:clamp(2.5rem,8vw,3.8rem);font-weight:700;color:#4a2c7a;letter-spacing:.08em;line-height:1.12;margin:0 0 32px} .lead{font-size:1.14rem;color:#4f465c;max-width:22em;margin:0} .sec{max-width:840px;margin:0 auto;padding:4px 20px 52px} .sec h2{font-size:1.42rem;color:#4a2c7a;margin:0 0 14px} .sec h3{font-size:1.06rem;color:#3d2a62;margin:0 0 8px} .sec p{margin:0 0 12px;color:#332b40;overflow-wrap:anywhere} .flow{margin:28px 0 0;padding:0} .flow article{margin:0 0 32px;padding:4px 0 4px 16px;border-left:3px solid #b9a3d4} .flow .n{display:block;font-size:12px;color:#6d4aa3;letter-spacing:.14em;font-weight:700;margin:0 0 8px} .faq details{border-bottom:1px solid #d5cfe0;padding:10px 0} .faq summary{font-weight:650;color:#3a2a58;padding:8px 0} .faq details p{margin:8px 0 10px} .mod{margin:16px 0 0} .foot{background:#ddd9e6;padding:28px 20px;font-size:14px;color:#5a5266} .foot-inner{max-width:840px;margin:0 auto} .foot a{color:#4a3274}</style><div class=\"page\"><header class=\"top\"><nav><a href=\"#intro\">简介</a><a href=\"#setup\">配置流程</a><a href=\"#scenes\">使用场景</a><a href=\"#plans\">套餐订阅</a><a href=\"#clients\">客户端</a><a href=\"#faq\">常见问题</a></nav></header><main><section class=\"hero\" id=\"top\"><h1>青云梯</h1><p class=\"lead\">把机场订阅、VPN 梯子与网络加速，写成一条留白清晰的配置路径。</p></section><section class=\"sec\" id=\"intro\"><h2>品牌简介</h2><p>青云梯面向需要更顺畅出站访问的个人用户，把机场订阅、VPN 梯子和客户端导入放在同一阅读节奏里。页面重点不是堆砌口号，而是让你看清从开通到连接的顺序：取得订阅、安装客户端、粘贴链接、允许系统授权，然后开始日常使用。</p><p>网络加速需求常见于跨境协作、资料查阅和公用网络环境。青云梯以订阅为核心说明这些场景，不在正文承诺未核实的速度、节点规模或评价。套餐价格与客户端入口由页面固定模块展示，其余步骤均可对照完成。</p></section><section class=\"sec\" id=\"setup\"><h2>配置流程</h2><p>第一次使用请按下列顺序操作。每一步只做一件事，跑通后再调整分流规则，避免同时改动过多选项。</p><div class=\"flow\"><article><span class=\"n\">步骤 01</span><h3>开通订阅并复制链接</h3><p>到本页套餐区域查看当前方案并完成开通。成功后你会得到一条订阅链接，后续所有设备都围绕它工作。请妥善保存，不要把链接发到公开频道。</p></article><article><span class=\"n\">步骤 02</span><h3>安装对应系统的客户端</h3><p>按手机或电脑系统，在客户端区域选择程序并完成安装。只使用本页提供的入口，避免来路不明的安装包改写配置。</p></article><article><span class=\"n\">步骤 03</span><h3>在客户端中导入订阅</h3><p>打开客户端，找到订阅、配置或 URL 导入。粘贴链接并执行更新。菜单名称因软件而异，核心相同：粘贴、更新、出现可选择的配置列表。</p></article><article><span class=\"n\">步骤 04</span><h3>授权并启用连接</h3><p>选择一条配置，打开连接开关。系统若弹出 VPN 授权或描述文件许可，按提示允许。授权是系统能力，不是额外账号。</p></article><article><span class=\"n\">步骤 05</span><h3>先默认规则，再按场景微调</h3><p>确认能访问目标站点后，再把会议、文档或流媒体域名加入代理或直连。配置以「能连上」为第一目标，规则可以以后再改。</p></article></div></section><section class=\"sec\" id=\"scenes\"><h2>使用场景</h2><h3>远程协作与会议</h3><p>文档、远程桌面和视频会议依赖持续出站。先按默认规则连通，再把会议相关域名放入代理列表，减少中途反复开关。</p><h3>资料与公开站点查阅</h3><p>学术页面、文档库与代码托管往往需要稳定访问。订阅更新一次后可反复使用，不必每次重新填写服务器信息。</p><h3>出行与公用网络</h3><p>酒店、校园或临时热点里，把客户端作为系统 VPN 接口即可，流程与居家相同：导入、更新、授权、连接。</p><h3>手机与电脑共用同一订阅</h3><p>同一条链接可在多台设备分别导入。各端独立更新，不要整包拷贝应用数据，以免配置互相覆盖。</p></section><section class=\"sec\" id=\"plans\"><h2>套餐与机场订阅</h2><p>以下为当前可购方案，数值由系统写入，请以模块内展示为准。开通后即可进入配置流程的第一步。</p><div class=\"mod\">{{PLANS_HTML}}</div></section><section class=\"sec\" id=\"clients\"><h2>客户端下载</h2><p>选择与系统匹配的客户端，安装后回到配置流程完成导入。下载入口以本区域为准，正文不另附地址。</p><div class=\"mod\">{{CLIENTS_HTML}}</div></section><section class=\"sec faq\" id=\"faq\"><h2>常见问题</h2><details><summary>青云梯是什么？</summary><p>青云梯是围绕机场订阅与 VPN 梯子组织的网络加速品牌说明页。它把获取订阅、安装客户端、导入配置和启用连接写成可执行步骤，方便对照操作，而不是只放空泛宣传。</p></details><details><summary>第一次使用需要准备什么？</summary><p>准备一台能安装客户端的手机或电脑，并在本页套餐区域完成订阅。复制订阅链接后，按配置流程导入即可，无需命令行或额外账号体系。</p></details><details><summary>机场订阅和常见 VPN 账号有何不同？</summary><p>机场订阅多用一条可更新的链接分发配置，客户端拉取后即可同步。常见 VPN 则多是账号密码登录。青云梯按「链接导入」说明操作，具体方案以套餐模块为准。</p></details><details><summary>可以在哪些设备上使用？</summary><p>只要系统有对应客户端，手机与电脑都可以导入同一订阅。居家、出行或校园网络下步骤一致。页面不对某一网络环境的速度作承诺。</p></details><details><summary>导入后无法连接时怎么处理？</summary><p>先确认订阅已更新、系统已授予 VPN 权限，再更换配置或切换本地网络后重试。若链接失效，回到套餐区域查看是否仍有效。不要用来源不明的文件覆盖现有订阅。</p></details><details><summary>客户端应该从哪里获取？</summary><p>使用本页「客户端下载」区域的入口。不同系统对应不同程序，下载后回到配置流程完成导入。正文中不会另列下载地址。</p></details></section></main><footer class=\"foot\"><div class=\"foot-inner\"><p>青云梯 · 机场订阅与 VPN 梯子配置说明</p><p><a href=\"#top\">返回顶部</a></p></div></footer></div>",
+          "hash": "7904774ccf4aa1781e1d99885c9c76aeef687944a4a2033b31874fe7342e639f",
+          "seo": {
+            "title": "青云梯官网｜VPN 梯子网络加速与客户端下载",
+            "keywords": "青云梯,青云梯VPN,青云梯机场,青云梯官网,VPN梯子,网络加速,加速器,客户端下载,机场订阅",
+            "description": "青云梯官网介绍机场订阅、VPN 梯子与网络加速的配置流程，说明使用场景、操作步骤与客户端下载入口，帮助你按步骤完成导入并开始连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ipuswrg.cn",
+    "host": "zh.ipuswrg.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "ipuswrg.cn",
+      "url": "https://ipuswrg.cn/",
+      "label": "次元链接(cylink)",
+      "apex": "ipuswrg.cn",
+      "kind": null,
+      "identity": "xerth4/page-2decf494d3d62fe1f718e974"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "57905abc113c050e6e767bb0fbc0deabd53c47b9649faa7c4872d705b5202c9c",
+    "sitemap.xml": "957933f8a29ba29988a50ea35578d235a97196a29269cd196d6f8e5b8feb8c20",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "39ca1cc47a8816dedb90cdd06cf2e860965270ca364ea54ed827cb7f0bd496fd",
+    "robots.txt": "ace1c2693686b1fb21eb0248fe1b3a49927bc8867d31bd69f974588c55c4bf15",
+    "37aa5be9fafdcbb9daa2e6ef4f6040d0.txt": "cb15c408d6f78296ee06d89c93ca77c95b428dd4dabd7ef11992a84f9da87f94"
+  },
+  "revision": "5fe1472e40ce5c476a6a488247776df77770f33d8739fc87a9ddde5233836b2d"
+}
